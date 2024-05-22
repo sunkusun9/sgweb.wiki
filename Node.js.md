@@ -2,6 +2,14 @@
 
 물론 Back-end까지도 Node.js를 사용하지만, 먼저 Front-end 개발 관점에서 Node.js를 리서치하고자 합니다.
 
+# NodeJS Introduction
+
+- Google Chrome에 탑재된 V8 javascipt 엔진을 바탕으로 만들어졌습니다.
+
+- NodeJS는 비동기 IO를 효과적으로 처리하기 위한 기능을 기본적으로 제공을 해줍니다. 
+
+### 설치
+
 [Node.js 설치](https://nodejs.org/en/download)
 
 커맨드 라인에서, 
