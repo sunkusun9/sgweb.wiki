@@ -8,9 +8,22 @@
 
 - NodeJS는 비동기 IO를 효과적으로 처리하기 위한 기능을 기본적으로 제공을 해줍니다. 
 
-### 설치
+## 설치
 
 [Node.js 설치](https://nodejs.org/en/download)
+
+[WSL에서 nodejs 구성 방법](https://learn.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl)
+
+## 개발 환경
+
+VSCode를 통한 개발 환경을 구축해봅니다. 
+
+Windows에서 wsl를 사용하면 편집과 디버깅을 모두 지원받을 수 있다고 합니다.
+
+1. Remote Development Extension을 설치합니다.
+
+
+## 실행
 
 커맨드 라인에서, 
 ```
